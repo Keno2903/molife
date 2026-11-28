@@ -27,7 +27,7 @@ export function Imprint() {
       <h1>Impressum</h1>
       <CompanyAddress />
       <p>Handelsregister HRB 126463, Amtsgericht Köln</p>
-      <p>Vertreten durch Andreas Waschk und Detlef Wintzen</p>
+      <p>Vertreten durch Detlef Wintzen</p>
       <h2>Kontakt</h2>
       <CompanyContact />
       <h2>Verbraucherstreitbeilegung</h2>

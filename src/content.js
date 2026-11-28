@@ -2,7 +2,24 @@ export const media = '/media/'
 export const email = 'info@mo-life.de'
 export const ticketUrl = 'https://www.ticketmaster.de/artist/molife-tickets/1438344'
 export const instagramUrl = 'https://www.instagram.com/molife.de'
-export const mapUrl = 'https://www.google.com/maps/search/?api=1&query=K%C3%B6lner+Stra%C3%9Fe+2%2C+53840+Troisdorf'
+export const location = {
+  street: 'Kölner Straße 2',
+  city: 'Troisdorf',
+  postalCode: '53840',
+  opens: '10:00',
+  closes: '22:00',
+}
+export const siteAddress = `${location.street}, ${location.postalCode} ${location.city}`
+export const siteOpeningHours = `${location.opens} – ${location.closes} Uhr`
+export const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(siteAddress)}`
+
+export const cardAndSoulUrl = 'https://cardandsoul.de/'
+export const cardAndSoulArticle = '/aktuelles/card-und-soul/'
+export const cardAndSoulOpeningDate = '1. Dezember 2026'
+export const parkingAddress = 'Kirchstraße 1, 53840 Troisdorf'
+export const parkingRate = '1 € pro Stunde'
+export const parkingDirectionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(parkingAddress)}`
+export const parkingAccessUrl = 'https://www.explorado-troisdorf.de/faqs/'
 
 export const categories = [
   { image: 'festivals', label: 'MO.festivals', target: 'cta-section' },
@@ -40,6 +57,25 @@ export const partners = [
     description: 'Bouldern, Klettern und Ninja-Sport bringen euch in Bewegung. Für Einsteiger und alle, die ihre nächste sportliche Herausforderung suchen.',
     href: 'https://stuntwerk.de/troisdorf/',
     link: 'Zum Stuntwerk',
+  },
+  {
+    id: 'card-und-soul',
+    name: 'Card & Soul',
+    image: 'card-and-soul-logo.png',
+    alt: '',
+    wordmark: true,
+    description: `Ab ${cardAndSoulOpeningDate} im MO.life. Der Troisdorfer Kartenladen bringt Sammelkarten, Manga und Fanartikel mit und ist ein Treffpunkt zum Spielen und Tauschen.`,
+    href: cardAndSoulArticle,
+    link: 'Mehr zum Einzug',
+  },
+  {
+    id: 'buddlys',
+    name: 'Buddlys Lab',
+    image: 'buddlys-product.webp',
+    alt: 'Konzeptdarstellung von vier Buddlys-Kuscheltieren',
+    description: 'Buddlys entwickelt KI-Kuscheltiere, mit denen Kinder ohne Bildschirm sprechen und Geschichten entdecken können. Im Lab fließt das Feedback von Familien in die Entwicklung ein.',
+    href: 'https://buddlys.de/',
+    link: 'Buddlys entdecken',
   },
 ]
 
