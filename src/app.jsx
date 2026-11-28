@@ -72,7 +72,7 @@ function Hero() {
         <img className="hero-logo" src={media + 'wordmark.svg'} alt="MO.life – makes my day" width="400" height="130" />
         <h1 id="home-title">Das neue Family-Entertainment-Center <br />in Troisdorf</h1>
         <div className="button-group">
-          <a className="button button-white" href="#bar-billard-dart">Zur Bar im Erdgeschoss</a>
+          <a className="button button-white" href="#bar-billard-dart">Mehr zur Bar im Erdgeschoss</a>
           <a className="button button-hero" href="#angebote-section">Angebote entdecken</a>
         </div>
       </div>
@@ -84,11 +84,11 @@ function Bar() {
   return (
     <article className="bar-feature split" id="bar-billard-dart" aria-labelledby="bar-title">
       <div className="copy">
-        <p className="eyebrow">Jetzt geöffnet im Erdgeschoss</p>
+        <p className="eyebrow">Öffnet bald im Erdgeschoss</p>
         <h3 id="bar-title">Bar, Billard und Dart</h3>
       </div>
       <div className="copy">
-        <p>Trefft euch auf einen Drink, spielt eine Runde Billard oder fordert eure Freunde am Dartboard heraus. Ihr findet die Bar unten im MO.life.</p>
+        <p>Bald könnt ihr euch auf einen Drink treffen, eine Runde Billard spielen oder euch am Dartboard messen.</p>
         <a className="button button-white" href="/aktuelles/bar-im-erdgeschoss/">Mehr zur neuen Bar</a>
       </div>
     </article>

@@ -28,12 +28,12 @@ export const posts = [
     slug: 'bar-im-erdgeschoss',
     title: 'Die Bar zieht ins Erdgeschoss ein',
     date: '2026-11-26',
-    summary: 'Die Bar im Erdgeschoss ist geöffnet. Kommt auf einen Drink vorbei oder spielt mit Freunden eine Runde Billard oder Dart.',
+    summary: 'Die Bar im Erdgeschoss öffnet bald. Freut euch auf Drinks, Billard und Dart im MO.life.',
     paragraphs: [
-      'Unten im MO.life gibt es jetzt einen Treffpunkt für alle, die nach dem Klettern, Spielen oder Entdecken noch zusammensitzen wollen. Auch für einen eigenen Abstecher mit Freunden seid ihr willkommen.',
-      'Ob ihr euch am Billardtisch ein Duell liefert, am Dartboard euer Ziel anvisiert oder einfach an der Bar ins Gespräch kommt, entscheidet ihr vor Ort. Ihr findet alles im Erdgeschoss des MO.life, Kölner Straße 2 in Troisdorf.',
+      'Unten im MO.life entsteht ein Treffpunkt für alle, die nach dem Klettern, Spielen oder Entdecken noch zusammensitzen wollen. Auch für einen Abstecher mit Freunden ist die Bar gedacht.',
+      'Nach der Eröffnung könnt ihr Billard oder Dart spielen und euch an der Bar auf einen Drink treffen. Ihr findet die Bar im Erdgeschoss des MO.life an der Kölner Straße 2 in Troisdorf.',
     ],
-    links: [{ label: 'Zur Bar im MO.life', href: '/#bar-billard-dart', primary: true }],
+    links: [{ label: 'Infos zur Bar im MO.life', href: '/#bar-billard-dart', primary: true }],
   },
   {
     slug: 'weihnachtsmarkt-koelner-strasse',
