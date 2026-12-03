@@ -1,4 +1,4 @@
-import { cardAndSoulOpeningDate, cardAndSoulUrl, parkingAddress, parkingDirectionsUrl, parkingRate } from './content.js'
+import { barOpeningDate, cardAndSoulOpeningDate, cardAndSoulUrl, parkingAddress, parkingDirectionsUrl, parkingRate } from './content.js'
 
 export const posts = [
   {
@@ -28,10 +28,10 @@ export const posts = [
     slug: 'bar-im-erdgeschoss',
     title: 'Die Bar zieht ins Erdgeschoss ein',
     date: '2026-11-26',
-    summary: 'Die Bar im Erdgeschoss öffnet bald. Freut euch auf Drinks, Billard und Dart im MO.life.',
+    summary: `Die Bar im Erdgeschoss öffnet am ${barOpeningDate}. Freut euch auf Drinks, Billard und Dart im MO.life.`,
     paragraphs: [
       'Unten im MO.life entsteht ein Treffpunkt für alle, die nach dem Klettern, Spielen oder Entdecken noch zusammensitzen wollen. Auch für einen Abstecher mit Freunden ist die Bar gedacht.',
-      'Nach der Eröffnung könnt ihr Billard oder Dart spielen und euch an der Bar auf einen Drink treffen. Ihr findet die Bar im Erdgeschoss des MO.life an der Kölner Straße 2 in Troisdorf.',
+      `Ab ${barOpeningDate} könnt ihr Billard oder Dart spielen und euch an der Bar auf einen Drink treffen. Ihr findet die Bar im Erdgeschoss des MO.life an der Kölner Straße 2 in Troisdorf.`,
     ],
     links: [{ label: 'Infos zur Bar im MO.life', href: '/#bar-billard-dart', primary: true }],
   },

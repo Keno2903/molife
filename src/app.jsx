@@ -2,7 +2,7 @@ import { StrictMode, useLayoutEffect, useRef, useState } from 'react'
 import {
   categories, email, gallery, instagramUrl, mapUrl,
   location, media, parkingAccessUrl, parkingAddress, parkingDirectionsUrl, parkingRate,
-  partners, siteAddress, siteOpeningHours, ticketUrl,
+  barOpeningDate, partners, siteAddress, siteOpeningHours, ticketUrl,
 } from './content.js'
 import { Imprint, Privacy } from './legal.jsx'
 import { NewsArticle, NewsIndex, NewsPreview } from './news.jsx'
@@ -84,11 +84,11 @@ function Bar() {
   return (
     <article className="bar-feature split" id="bar-billard-dart" aria-labelledby="bar-title">
       <div className="copy">
-        <p className="eyebrow">Öffnet bald im Erdgeschoss</p>
+        <p className="eyebrow">Eröffnung am {barOpeningDate} im Erdgeschoss</p>
         <h3 id="bar-title">Bar, Billard und Dart</h3>
       </div>
       <div className="copy">
-        <p>Bald könnt ihr euch auf einen Drink treffen, eine Runde Billard spielen oder euch am Dartboard messen.</p>
+        <p>Ab {barOpeningDate} könnt ihr euch auf einen Drink treffen, eine Runde Billard spielen oder euch am Dartboard messen.</p>
         <a className="button button-white" href="/aktuelles/bar-im-erdgeschoss/">Mehr zur neuen Bar</a>
       </div>
     </article>

@@ -16,6 +16,7 @@ export const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeU
 export const cardAndSoulUrl = 'https://cardandsoul.de/'
 export const cardAndSoulArticle = '/aktuelles/card-und-soul/'
 export const cardAndSoulOpeningDate = '1. Dezember 2026'
+export const barOpeningDate = 'Freitag, 4. Dezember 2026'
 export const parkingAddress = 'Kirchstraße 1, 53840 Troisdorf'
 export const parkingRate = '1 € pro Stunde'
 export const parkingDirectionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(parkingAddress)}`
